@@ -1,0 +1,2 @@
+timestamp,target,endpoint,parameter,payload,type,risk,description
+2026-05-29T12:43:58.304914,http://127.0.0.1:5000/users?id=1,/users,id,',Error-Based (SQLite),High,Database error leaked indicating vulnerability.

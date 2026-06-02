@@ -1,0 +1,16 @@
+{
+    "scan_time": "2026-05-29T12:43:58.334203",
+    "total_findings": 1,
+    "findings": [
+        {
+            "timestamp": "2026-05-29T12:43:58.304914",
+            "target": "http://127.0.0.1:5000/users?id=1",
+            "endpoint": "/users",
+            "parameter": "id",
+            "payload": "'",
+            "type": "Error-Based (SQLite)",
+            "risk": "High",
+            "description": "Database error leaked indicating vulnerability."
+        }
+    ]
+}

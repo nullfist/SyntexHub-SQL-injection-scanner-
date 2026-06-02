@@ -1,0 +1,14 @@
+==================================================
+Syntexchub SQL Injection Scanner Report
+Generated: 2026-05-29 12:43:58
+==================================================
+
+--- Finding 1 ---
+Target:    http://127.0.0.1:5000/users?id=1
+Endpoint:  /users
+Parameter: id
+Payload:   '
+Type:      Error-Based (SQLite)
+Risk:      High
+Desc:      Database error leaked indicating vulnerability.
+
